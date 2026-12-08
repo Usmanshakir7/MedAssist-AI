@@ -85,10 +85,6 @@ streamlit run app.py
 
 Improve extraction validation across different CBC layouts; add a user-confirmation step before storing results; handle multi-page PDFs; improve clinical-context and reference-interval safeguards; strengthen privacy/security; and expand evaluation to other lab report types.
 
-## Detailed documentation
-
-See [**MedAssistAI/README.md**](MedAssistAI/README.md) for full architecture, setup, optional Google Sheets instructions, and limitations.
-
 ---
 
 **Developed by [Usman Shakir](https://github.com/Usmanshakir7)**
