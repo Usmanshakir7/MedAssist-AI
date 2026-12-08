@@ -29,6 +29,14 @@ flowchart TD
   D --> G[English or Urdu AI Insights]
 ```
 
+## How to use it
+
+1. Create an account in the app, or log in with an existing one.
+2. Go to Upload and choose a lab-report image (JPG/PNG) or a PDF. Only the first page of a PDF is read.
+3. Check the extracted values against your original report. Do not rely on them without checking.
+4. Open Reports to see a single report, or Dashboard to see trends for a repeated test over time.
+5. Open AI Insights for an educational explanation in English or Urdu.
+
 ## Technology
 
 | Layer | Stack |
