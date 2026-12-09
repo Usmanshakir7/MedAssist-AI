@@ -114,7 +114,12 @@ streamlit run app.py
 
 ## Project roadmap
 
-Improve extraction validation across different CBC layouts; add a user-confirmation step before storing results; handle multi-page PDFs; improve clinical-context and reference-interval safeguards; strengthen privacy/security; and expand evaluation to other lab report types.
+- Improve extraction validation across different CBC layouts.
+- Add a user-confirmation step before storing results.
+- Handle multi-page PDFs.
+- Improve clinical-context and reference-interval safeguards.
+- Strengthen privacy and security.
+- Expand evaluation to other lab report types.
 
 ---
 
