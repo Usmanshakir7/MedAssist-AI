@@ -37,6 +37,29 @@ flowchart TD
 4. Open Reports to see a single report, or Dashboard to see trends for a repeated test over time.
 5. Open AI Insights for an educational explanation in English or Urdu.
 
+## Project structure
+
+```
+MedAssist-AI/
+├── .devcontainer/
+├── LICENSE
+├── .gitignore
+├── README.md
+└── MedAssistAI/
+    ├── app.py
+    ├── requirements.txt
+    ├── theme.py
+    ├── test_user.py
+    ├── test_google_sheet.py
+    ├── ai/
+    ├── auth/
+    ├── database/
+    ├── ocr/
+    ├── pages/
+    ├── uploads/
+    └── views/
+```
+
 ## Technology
 
 | Layer | Stack |
