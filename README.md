@@ -37,6 +37,18 @@ flowchart TD
 4. Open Reports to see a single report, or Dashboard to see trends for a repeated test over time.
 5. Open AI Insights for an educational explanation in English or Urdu.
 
+## Supported report types
+
+- CBC
+- Blood Sugar
+- Lipid Profile
+- Liver Function Test
+- Kidney Function Test
+- Thyroid Profile
+- Other
+
+Coverage and quality vary by lab and layout.
+
 ## Project structure
 
 ```
