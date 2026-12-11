@@ -37,6 +37,13 @@ flowchart TD
 4. Open Reports to see a single report, or Dashboard to see trends for a repeated test over time.
 5. Open AI Insights for an educational explanation in English or Urdu.
 
+## Before you trust a result
+
+- Compare the extracted values, units and reference ranges with the original report.
+- Only the first page of a PDF is read.
+- Normal, Low and High are a simple guide, not a medical judgement.
+- Use synthetic or de-identified reports, and never commit private reports or API keys.
+
 ## Supported report types
 
 - CBC
