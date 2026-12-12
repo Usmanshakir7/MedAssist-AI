@@ -56,6 +56,12 @@ flowchart TD
 
 Coverage and quality vary by lab and layout.
 
+## Exporting your data
+
+- Saved reports can be exported as CSV.
+- Report data can also be exported as CSV or JSON from Settings.
+- A saved report can be deleted from your history when you no longer need it.
+
 ## Project structure
 
 ```
