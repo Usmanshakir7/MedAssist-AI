@@ -56,6 +56,12 @@ flowchart TD
 
 Coverage and quality vary by lab and layout.
 
+## Report status labels
+
+- Numeric values are compared with the reference ranges extracted from the report.
+- Each value is labelled Normal, Low, High or Unknown.
+- These labels are a simple guide, not a medical judgement. Always check the extracted values against the original report.
+
 ## Exporting your data
 
 - Saved reports can be exported as CSV.
