@@ -68,6 +68,12 @@ Coverage and quality vary by lab and layout.
 - Report data can also be exported as CSV or JSON from Settings.
 - A saved report can be deleted from your history when you no longer need it.
 
+## Languages
+
+- AI Insights explanations are available in English or Urdu.
+- Optional Urdu dietary suggestions are also available.
+- These explanations are educational only and are not a substitute for professional clinical advice.
+
 ## Project structure
 
 ```
