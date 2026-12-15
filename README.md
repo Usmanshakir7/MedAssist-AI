@@ -37,6 +37,13 @@ flowchart TD
 4. Open Reports to see a single report, or Dashboard to see trends for a repeated test over time.
 5. Open AI Insights for an educational explanation in English or Urdu.
 
+## Tips for a clearer upload
+
+- Use a clear, straight photo or scan with all test names, values, units and reference ranges visible.
+- Avoid glare, shadows and cropped edges, as they can cause values to be misread.
+- JPG/PNG images are read in full; for a PDF, only the first page is read.
+- Always check the extracted values against your original report.
+
 ## Before you trust a result
 
 - Compare the extracted values, units and reference ranges with the original report.
