@@ -81,6 +81,13 @@ Coverage and quality vary by lab and layout.
 - Optional Urdu dietary suggestions are also available.
 - These explanations are educational only and are not a substitute for professional clinical advice.
 
+## Privacy notes
+
+- Use synthetic or de-identified lab reports when testing the app.
+- Never commit private reports or API keys to the repository.
+- Optional Google Sheets sync, when configured, syncs limited user-account metadata and does not sync passwords.
+- A saved report can be deleted from your history when you no longer need it.
+
 ## Project structure
 
 ```
