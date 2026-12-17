@@ -51,6 +51,13 @@ flowchart TD
 - Normal, Low and High are a simple guide, not a medical judgement.
 - Use synthetic or de-identified reports, and never commit private reports or API keys.
 
+## If extraction looks wrong
+
+- Check the photo or scan is clear, straight and not cropped, with no glare or shadows.
+- For a PDF, remember only the first page is read.
+- Compare every extracted value, unit and reference range with the original report before using it.
+- If extraction fails, check that a valid Gemini API key is set and that the model/quota is available.
+
 ## Supported report types
 
 - CBC
