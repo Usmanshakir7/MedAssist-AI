@@ -182,3 +182,10 @@ streamlit run app.py
 ---
 
 **Developed by [Usman Shakir](https://github.com/Usmanshakir7)**
+
+## Known limitations
+
+- Only the first page of a PDF report is processed.
+- Extraction quality can vary with image clarity, report layout, and lab format, so extracted values should be checked against the original report.
+- Report categories and Normal, Low, and High labels are simple guides based on extracted names and reference ranges; they are not a clinical interpretation.
+- This is an educational student prototype and has not been clinically validated.
