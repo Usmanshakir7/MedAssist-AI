@@ -189,3 +189,10 @@ streamlit run app.py
 - Extraction quality can vary with image clarity, report layout, and lab format, so extracted values should be checked against the original report.
 - Report categories and Normal, Low, and High labels are simple guides based on extracted names and reference ranges; they are not a clinical interpretation.
 - This is an educational student prototype and has not been clinically validated.
+
+## Reporting an issue
+
+- Describe the steps that led to the problem and what you expected to happen.
+- Include the file type you uploaded (JPG, PNG, or PDF) and any error message shown.
+- Do not share private lab reports, personal health information, API keys, or passwords.
+- If possible, test again with a synthetic or de-identified report before reporting.
