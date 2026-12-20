@@ -196,3 +196,10 @@ streamlit run app.py
 - Include the file type you uploaded (JPG, PNG, or PDF) and any error message shown.
 - Do not share private lab reports, personal health information, API keys, or passwords.
 - If possible, test again with a synthetic or de-identified report before reporting.
+
+## What this project is not
+
+- It is not a replacement for a doctor, a laboratory, or professional medical advice.
+- It does not diagnose any condition, prescribe treatment, or decide whether a result is safe.
+- It is a student learning project for organising reports and understanding them in simple words.
+- If a value looks worrying, or you feel unwell, please consult a qualified clinician.
