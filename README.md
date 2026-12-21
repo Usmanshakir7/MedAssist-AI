@@ -203,3 +203,9 @@ streamlit run app.py
 - It does not diagnose any condition, prescribe treatment, or decide whether a result is safe.
 - It is a student learning project for organising reports and understanding them in simple words.
 - If a value looks worrying, or you feel unwell, please consult a qualified clinician.
+
+## Comparing reports over time
+
+When you compare two lab reports, check that the test names and units match before comparing the numbers. A value can look different only because the unit changed. Also note the report dates, so older and newer results are not mixed up.
+
+If a change looks large or confusing, discuss it with a qualified healthcare professional instead of relying only on the app's educational explanation.
