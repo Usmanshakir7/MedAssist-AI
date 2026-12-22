@@ -209,3 +209,9 @@ streamlit run app.py
 When you compare two lab reports, check that the test names and units match before comparing the numbers. A value can look different only because the unit changed. Also note the report dates, so older and newer results are not mixed up.
 
 If a change looks large or confusing, discuss it with a qualified healthcare professional instead of relying only on the app's educational explanation.
+
+## Reading reference ranges
+
+A result should be read with the reference range printed on the same lab report. Reference ranges can differ between laboratories, and they may also vary by age, sex, and testing method, so a range from another report or website may not apply.
+
+MedAssistAI shows extracted values for educational understanding only. If a value falls outside the printed range, or if you have symptoms or concerns, discuss the original report with a qualified healthcare professional.
