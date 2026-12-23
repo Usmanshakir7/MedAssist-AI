@@ -215,3 +215,14 @@ If a change looks large or confusing, discuss it with a qualified healthcare pro
 A result should be read with the reference range printed on the same lab report. Reference ranges can differ between laboratories, and they may also vary by age, sex, and testing method, so a range from another report or website may not apply.
 
 MedAssistAI shows extracted values for educational understanding only. If a value falls outside the printed range, or if you have symptoms or concerns, discuss the original report with a qualified healthcare professional.
+
+## Questions to take to your clinician
+
+If a result is outside the printed reference range, it can help to ask:
+
+- Does this result need to be repeated, and if so, when?
+- Could food, fasting, medicines, or a recent illness have affected it?
+- Which other results should be read together with this one?
+- What change would matter, and what follow-up do you recommend?
+
+Bring the original lab report to the appointment. MedAssistAI explanations are educational only and cannot replace advice from a qualified healthcare professional.
