@@ -226,3 +226,11 @@ If a result is outside the printed reference range, it can help to ask:
 - What change would matter, and what follow-up do you recommend?
 
 Bring the original lab report to the appointment. MedAssistAI explanations are educational only and cannot replace advice from a qualified healthcare professional.
+
+## A simple record-keeping routine
+
+- Save each report soon after you receive it, while the date and lab details are still clear.
+- Check the extracted test names, values, and units against the original report before saving.
+- Keep the original lab report with your records; MedAssistAI is a companion to it, not a replacement.
+- Export your saved data from time to time so you have a backup outside the app.
+- Delete test or duplicate reports from your history so trends stay easy to read.
