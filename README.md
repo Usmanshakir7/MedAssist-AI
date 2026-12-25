@@ -234,3 +234,12 @@ Bring the original lab report to the appointment. MedAssistAI explanations are e
 - Keep the original lab report with your records; MedAssistAI is a companion to it, not a replacement.
 - Export your saved data from time to time so you have a backup outside the app.
 - Delete test or duplicate reports from your history so trends stay easy to read.
+
+## Keeping report dates clear
+
+- Check that the report date shown in the app matches the date printed on the original lab report.
+- If you upload an older report later, keep its original date so trends stay in the right order.
+- When two reports are from the same day, note which lab each one came from before comparing values.
+- A wrong date can make a normal change over time look sudden, so fix the date before reading the trend.
+
+MedAssistAI organises reports for educational understanding only. Always confirm dates and values against the original lab report.
