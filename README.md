@@ -243,3 +243,7 @@ Bring the original lab report to the appointment. MedAssistAI explanations are e
 - A wrong date can make a normal change over time look sudden, so fix the date before reading the trend.
 
 MedAssistAI organises reports for educational understanding only. Always confirm dates and values against the original lab report.
+
+## Keeping one copy of each report
+
+Save one clear copy of each lab report with its date in the file name. If you upload the same report twice, keep the clearer copy and remove the duplicate from your own records so trends are not counted twice.
