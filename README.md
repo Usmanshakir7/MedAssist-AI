@@ -251,3 +251,9 @@ Save one clear copy of each lab report with its date in the file name. If you up
 ## Checking trends over time
 
 When comparing repeated tests, look at the report dates together with the values. A trend is easier to understand when reports are in date order and the units stay the same.
+
+## Checking the report date
+
+Before saving a report, check that the date shown in the app matches the date printed on the lab report. Trends are only useful when reports are in the right order, and an upload date is not always the same as the test date.
+
+If the date looks wrong, note the correct date from the original report before comparing values over time.
