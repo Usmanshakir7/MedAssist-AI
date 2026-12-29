@@ -257,3 +257,9 @@ When comparing repeated tests, look at the report dates together with the values
 Before saving a report, check that the date shown in the app matches the date printed on the lab report. Trends are only useful when reports are in the right order, and an upload date is not always the same as the test date.
 
 If the date looks wrong, note the correct date from the original report before comparing values over time.
+
+## Units matter when comparing values
+
+The same test can be reported in different units by different labs — for example, glucose in mg/dL or mmol/L. Before comparing two reports, check that the units match; a value can look very different when only the unit has changed.
+
+MedAssistAI keeps the unit from each report alongside the value, so always read them together. If the units differ between reports, convert one before judging whether a result has risen or fallen, and confirm anything unclear with your clinician.
